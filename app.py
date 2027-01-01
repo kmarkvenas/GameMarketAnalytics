@@ -12,21 +12,22 @@ st.set_page_config(page_title="GameMarket Analytics", page_icon="🎮", layout="
 st.title("🎮 GameMarket Analytics")
 st.caption("Explore historical video game sales, compare markets, and test a machine-learning sales model.")
 
-with st.sidebar:
-    st.header("Data")
-    uploaded = st.file_uploader("Upload a Kaggle-style video game sales CSV", type=["csv"])
-    st.caption("Expected columns: Name, Platform, Year, Genre, Publisher, regional sales, Global_Sales.")
-    st.divider()
-    st.caption("The included demo dataset is synthetic. Replace it with the Kaggle dataset for real analysis.")
+#with st.sidebar:
+#    st.header("Data")
+#    uploaded = st.file_uploader("Upload a Kaggle-style video game sales CSV", type=["csv"])
+#    st.caption("Expected columns: Name, Platform, Year, Genre, Publisher, regional sales, Global_Sales.")
+#    st.divider()
+#    st.caption("The included demo dataset is synthetic. Replace it with the Kaggle dataset for real analysis.")
 
 try:
-    df = load_sales_data(uploaded)
+    #df = load_sales_data(uploaded)
+    df = load_sales_data()
 except Exception as exc:
     st.error(f"Unable to load data: {exc}")
     st.stop()
 
 with st.sidebar:
-    st.success(f"Loaded {len(df):,} records")
+    #st.success(f"Loaded {len(df):,} records")
     genres = ["All"] + sorted(df["Genre"].dropna().unique().tolist())
     selected_genre = st.selectbox("Filter genre", genres)
     platforms = ["All"] + sorted(df["Platform"].dropna().unique().tolist())
