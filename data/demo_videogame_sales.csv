@@ -1,0 +1,651 @@
+Name,Platform,Year,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales
+Demo Game 001,Switch,2010,Action,Sega,1.37,0.25,0.16,0.28,2.06
+Demo Game 002,Wii,2023,Racing,Electronic Arts,0.71,0.17,0.03,0.05,0.96
+Demo Game 003,Switch,2008,Sports,Capcom,1.41,0.95,0.61,0.33,3.31
+Demo Game 004,Switch,2024,Adventure,Ubisoft,0.12,0.3,0.02,0.02,0.47
+Demo Game 005,DS,2020,Adventure,Electronic Arts,0.14,0.09,0.04,0.01,0.28
+Demo Game 006,PS3,2000,Puzzle,Bandai Namco,0.66,0.3,0.06,0.02,1.04
+Demo Game 007,PC,2011,Platform,Sega,0.04,0.06,0.03,0.02,0.14
+Demo Game 008,PS4,2010,Adventure,Activision,0.05,0.1,0.05,0.02,0.22
+Demo Game 009,PC,2010,Adventure,Sony,0.41,0.37,0.27,0.18,1.23
+Demo Game 010,PS3,2017,Adventure,Sony,0.59,0.46,0.02,0.44,1.51
+Demo Game 011,PSP,2017,Role-Playing,Sony,0.25,0.16,0.03,0.09,0.53
+Demo Game 012,DS,2005,Sports,Capcom,1.23,0.28,0.16,0.06,1.73
+Demo Game 013,X360,2016,Sports,Nintendo,0.1,0.14,0.03,0.07,0.35
+Demo Game 014,PS3,2023,Strategy,Activision,0.18,0.29,0.03,0.03,0.53
+Demo Game 015,DS,2012,Shooter,Sega,0.56,0.95,0.17,0.01,1.69
+Demo Game 016,3DS,2022,Role-Playing,Nintendo,0.23,0.25,0.16,0.02,0.66
+Demo Game 017,PS3,2022,Role-Playing,Sega,0.04,0.16,0.04,0.01,0.24
+Demo Game 018,PS4,2012,Simulation,Sega,0.29,0.25,0.02,0.19,0.75
+Demo Game 019,3DS,2022,Puzzle,Activision,0.62,0.19,0.14,0.09,1.04
+Demo Game 020,PSP,2006,Action,Indie Studio,3.77,0.98,0.1,0.23,5.07
+Demo Game 021,PSP,2012,Role-Playing,Sony,0.34,0.23,0.0,0.09,0.66
+Demo Game 022,X360,2004,Strategy,Sony,0.29,0.15,0.08,0.04,0.56
+Demo Game 023,DS,2016,Sports,Take-Two,1.96,1.44,0.7,0.16,4.26
+Demo Game 024,DS,2024,Strategy,Nintendo,1.91,0.82,1.22,1.89,5.85
+Demo Game 025,Switch,2005,Shooter,Sony,0.11,0.55,0.02,0.15,0.83
+Demo Game 026,DS,2006,Shooter,Take-Two,0.04,0.25,0.01,0.01,0.31
+Demo Game 027,Wii,2003,Role-Playing,Indie Studio,1.12,0.64,0.19,0.0,1.95
+Demo Game 028,X360,2017,Platform,Take-Two,0.44,0.28,0.14,0.06,0.91
+Demo Game 029,PS4,2014,Shooter,Sega,0.28,0.41,0.36,0.38,1.43
+Demo Game 030,PS2,2021,Simulation,Bandai Namco,0.35,0.65,0.14,0.26,1.41
+Demo Game 031,X360,2021,Role-Playing,Indie Studio,0.03,0.03,0.0,0.0,0.06
+Demo Game 032,Wii,2009,Role-Playing,Take-Two,0.27,0.18,0.14,0.06,0.64
+Demo Game 033,X360,2021,Platform,Indie Studio,0.6,0.32,0.26,0.03,1.21
+Demo Game 034,3DS,2003,Racing,Indie Studio,1.19,0.97,0.2,0.15,2.51
+Demo Game 035,X360,2019,Platform,Sony,0.15,0.09,0.1,0.05,0.39
+Demo Game 036,DS,2013,Platform,Sega,0.35,0.31,0.28,0.02,0.96
+Demo Game 037,Switch,2016,Adventure,Activision,1.1,0.89,0.22,0.05,2.27
+Demo Game 038,PSP,2010,Action,Take-Two,0.52,0.11,0.15,0.09,0.86
+Demo Game 039,Switch,2023,Action,Bandai Namco,1.46,0.07,0.08,0.09,1.69
+Demo Game 040,3DS,2007,Strategy,Sony,0.04,0.07,0.02,0.03,0.16
+Demo Game 041,PS3,2024,Action,Sega,0.2,0.16,0.02,0.12,0.5
+Demo Game 042,PS3,2022,Puzzle,Nintendo,0.43,0.64,0.02,0.22,1.31
+Demo Game 043,PS2,2020,Shooter,Sega,0.31,0.46,0.03,0.04,0.84
+Demo Game 044,Switch,2015,Racing,Take-Two,0.13,0.08,0.11,0.03,0.34
+Demo Game 045,PS2,2015,Racing,Nintendo,0.45,0.65,0.07,0.27,1.44
+Demo Game 046,Switch,2015,Racing,Activision,0.45,0.23,0.27,0.13,1.08
+Demo Game 047,PS3,2012,Sports,Sony,0.8,0.25,0.23,0.1,1.38
+Demo Game 048,PC,2010,Platform,Indie Studio,0.13,0.13,0.07,0.01,0.34
+Demo Game 049,X360,2014,Action,Ubisoft,0.19,0.25,0.16,0.04,0.65
+Demo Game 050,Wii,2012,Racing,Indie Studio,1.73,1.24,0.17,0.61,3.75
+Demo Game 051,DS,2002,Role-Playing,Nintendo,1.09,0.4,0.12,0.12,1.74
+Demo Game 052,PS2,2020,Adventure,Sony,0.12,0.03,0.01,0.05,0.2
+Demo Game 053,Wii,2017,Platform,Capcom,0.08,0.07,0.03,0.01,0.19
+Demo Game 054,3DS,2024,Platform,Indie Studio,0.1,0.12,0.03,0.05,0.3
+Demo Game 055,DS,2011,Action,Sony,0.16,0.3,0.15,0.17,0.78
+Demo Game 056,DS,2002,Strategy,Nintendo,0.06,0.07,0.02,0.01,0.17
+Demo Game 057,X360,2008,Strategy,Bandai Namco,0.35,0.59,0.05,0.16,1.14
+Demo Game 058,Wii,2012,Role-Playing,Take-Two,0.17,0.28,0.03,0.05,0.54
+Demo Game 059,PS2,2023,Shooter,Sega,0.89,0.6,0.07,0.38,1.94
+Demo Game 060,PC,2011,Puzzle,Bandai Namco,0.39,0.11,0.02,0.09,0.61
+Demo Game 061,DS,2013,Puzzle,Sega,0.54,0.1,0.08,0.41,1.13
+Demo Game 062,DS,2024,Puzzle,Ubisoft,0.63,0.45,0.41,0.01,1.5
+Demo Game 063,Wii,2001,Action,Indie Studio,0.21,0.18,0.01,0.0,0.4
+Demo Game 064,PC,2021,Sports,Activision,0.48,0.43,0.07,0.02,1.01
+Demo Game 065,3DS,2008,Platform,Take-Two,4.77,3.84,1.34,0.03,9.97
+Demo Game 066,Wii,2017,Simulation,Sony,1.1,0.26,0.21,0.23,1.8
+Demo Game 067,X360,2009,Strategy,Nintendo,0.26,0.21,0.05,0.01,0.53
+Demo Game 068,PC,2008,Adventure,Bandai Namco,0.14,0.19,0.11,0.12,0.56
+Demo Game 069,PSP,2013,Puzzle,Ubisoft,0.03,0.01,0.01,0.01,0.06
+Demo Game 070,PS4,2014,Action,Nintendo,0.34,0.43,0.06,0.61,1.43
+Demo Game 071,Switch,2004,Shooter,Sony,0.86,0.24,0.09,0.96,2.15
+Demo Game 072,PS2,2006,Shooter,Nintendo,0.11,0.29,0.01,0.01,0.43
+Demo Game 073,PC,2005,Puzzle,Sony,0.64,0.56,0.05,0.11,1.36
+Demo Game 074,DS,2008,Shooter,Nintendo,0.71,0.64,0.07,0.8,2.22
+Demo Game 075,PSP,2001,Shooter,Sony,0.15,0.13,0.04,0.0,0.32
+Demo Game 076,PS2,2002,Puzzle,Electronic Arts,0.06,0.01,0.01,0.01,0.09
+Demo Game 077,PS3,2019,Platform,Bandai Namco,0.1,0.04,0.12,0.06,0.32
+Demo Game 078,Wii,2019,Sports,Take-Two,0.94,0.6,0.19,0.0,1.74
+Demo Game 079,PS3,2018,Strategy,Sega,2.52,0.99,0.3,0.37,4.19
+Demo Game 080,PS3,2012,Action,Capcom,0.07,0.14,0.02,0.03,0.26
+Demo Game 081,X360,2015,Platform,Electronic Arts,0.21,0.35,0.0,0.11,0.67
+Demo Game 082,PS4,2021,Sports,Bandai Namco,0.22,0.35,0.31,0.14,1.01
+Demo Game 083,PSP,2010,Strategy,Electronic Arts,0.4,0.41,0.06,0.09,0.97
+Demo Game 084,PC,2003,Sports,Sony,0.11,0.05,0.04,0.1,0.31
+Demo Game 085,Switch,2019,Simulation,Take-Two,1.46,1.37,0.56,0.33,3.71
+Demo Game 086,PS2,2024,Platform,Activision,0.49,0.18,0.02,0.23,0.93
+Demo Game 087,DS,2004,Racing,Nintendo,0.31,0.26,0.02,0.34,0.92
+Demo Game 088,3DS,2006,Racing,Ubisoft,0.41,0.51,0.35,0.52,1.79
+Demo Game 089,PC,2012,Shooter,Sega,0.05,0.04,0.02,0.02,0.14
+Demo Game 090,PSP,2001,Role-Playing,Take-Two,0.76,0.18,0.07,0.03,1.04
+Demo Game 091,3DS,2014,Sports,Ubisoft,0.18,0.14,0.03,0.06,0.41
+Demo Game 092,PS3,2022,Platform,Activision,0.1,0.05,0.05,0.02,0.22
+Demo Game 093,3DS,2021,Sports,Take-Two,0.22,0.03,0.01,0.11,0.37
+Demo Game 094,X360,2012,Role-Playing,Activision,0.26,0.17,0.09,0.13,0.66
+Demo Game 095,PS3,2013,Sports,Ubisoft,0.09,0.13,0.06,0.03,0.31
+Demo Game 096,DS,2013,Adventure,Take-Two,0.55,0.14,0.39,0.17,1.25
+Demo Game 097,Switch,2019,Action,Sega,2.85,1.92,0.1,0.04,4.9
+Demo Game 098,DS,2003,Role-Playing,Capcom,0.28,0.33,0.02,0.05,0.68
+Demo Game 099,X360,2011,Simulation,Nintendo,0.15,0.49,0.21,0.39,1.24
+Demo Game 100,Switch,2024,Strategy,Activision,0.11,0.26,0.13,0.07,0.58
+Demo Game 101,Switch,2012,Sports,Take-Two,0.62,0.19,0.2,0.1,1.11
+Demo Game 102,PC,2016,Role-Playing,Electronic Arts,0.64,0.91,0.01,0.1,1.66
+Demo Game 103,PS3,2006,Sports,Bandai Namco,0.32,0.22,0.11,0.04,0.7
+Demo Game 104,PC,2006,Racing,Capcom,0.36,0.19,0.09,0.14,0.78
+Demo Game 105,PC,2011,Adventure,Ubisoft,0.78,0.74,0.17,0.06,1.74
+Demo Game 106,PSP,2023,Platform,Indie Studio,0.1,0.05,0.14,0.01,0.3
+Demo Game 107,PC,2007,Simulation,Sega,0.29,0.4,0.18,0.0,0.88
+Demo Game 108,Wii,2019,Action,Sony,3.11,1.13,0.07,0.45,4.75
+Demo Game 109,DS,2015,Action,Sony,0.4,0.14,0.06,0.03,0.62
+Demo Game 110,PS3,2020,Platform,Capcom,0.64,0.59,0.25,0.01,1.5
+Demo Game 111,Switch,2024,Simulation,Electronic Arts,1.42,0.89,0.05,0.33,2.7
+Demo Game 112,3DS,2010,Adventure,Indie Studio,1.36,0.22,0.2,0.02,1.8
+Demo Game 113,PS3,2013,Role-Playing,Ubisoft,0.15,0.05,0.03,0.06,0.29
+Demo Game 114,PS3,2003,Role-Playing,Nintendo,0.04,0.03,0.02,0.01,0.1
+Demo Game 115,Switch,2012,Role-Playing,Activision,0.66,0.04,0.08,0.0,0.78
+Demo Game 116,PS3,2004,Role-Playing,Electronic Arts,0.83,0.7,0.4,0.25,2.18
+Demo Game 117,PSP,2021,Adventure,Indie Studio,0.03,0.04,0.0,0.12,0.19
+Demo Game 118,Switch,2000,Role-Playing,Sony,0.16,0.25,0.08,0.05,0.54
+Demo Game 119,Wii,2006,Sports,Capcom,0.52,0.55,0.33,0.3,1.7
+Demo Game 120,PC,2004,Strategy,Capcom,0.34,0.11,0.21,0.02,0.68
+Demo Game 121,PC,2005,Role-Playing,Nintendo,0.07,0.16,0.02,0.02,0.27
+Demo Game 122,PS2,2008,Shooter,Take-Two,1.03,0.45,0.01,0.02,1.51
+Demo Game 123,3DS,2018,Sports,Indie Studio,1.75,0.58,0.77,0.44,3.54
+Demo Game 124,3DS,2004,Adventure,Indie Studio,0.12,0.03,0.1,0.01,0.25
+Demo Game 125,Wii,2004,Simulation,Activision,1.69,1.73,0.63,0.17,4.23
+Demo Game 126,PSP,2009,Puzzle,Capcom,0.11,0.03,0.01,0.02,0.16
+Demo Game 127,Wii,2002,Action,Take-Two,0.34,0.26,0.05,0.04,0.69
+Demo Game 128,PSP,2014,Adventure,Electronic Arts,1.05,0.3,0.06,0.01,1.41
+Demo Game 129,PC,2014,Adventure,Indie Studio,0.49,0.04,0.08,0.02,0.63
+Demo Game 130,3DS,2009,Puzzle,Indie Studio,0.52,0.28,0.17,0.81,1.78
+Demo Game 131,3DS,2004,Strategy,Bandai Namco,0.09,0.11,0.07,0.02,0.3
+Demo Game 132,PS3,2019,Sports,Bandai Namco,0.15,0.25,0.05,0.05,0.5
+Demo Game 133,PS3,2016,Racing,Sega,0.14,0.54,0.01,0.07,0.76
+Demo Game 134,Wii,2002,Platform,Electronic Arts,0.58,1.05,0.26,0.26,2.15
+Demo Game 135,DS,2010,Role-Playing,Electronic Arts,0.23,0.8,0.03,0.32,1.39
+Demo Game 136,PS2,2023,Role-Playing,Ubisoft,0.11,0.09,0.01,0.03,0.25
+Demo Game 137,DS,2001,Strategy,Indie Studio,0.07,0.04,0.04,0.0,0.16
+Demo Game 138,3DS,2024,Racing,Electronic Arts,0.2,0.57,0.19,0.21,1.17
+Demo Game 139,Switch,2012,Platform,Capcom,0.21,0.19,0.01,0.15,0.57
+Demo Game 140,PSP,2015,Sports,Bandai Namco,0.19,0.31,0.03,0.04,0.57
+Demo Game 141,PS4,2001,Action,Take-Two,0.23,0.36,0.16,0.05,0.79
+Demo Game 142,3DS,2015,Racing,Bandai Namco,0.1,0.02,0.04,0.01,0.16
+Demo Game 143,Switch,2013,Role-Playing,Electronic Arts,0.75,0.15,0.24,0.01,1.15
+Demo Game 144,PSP,2004,Strategy,Capcom,0.08,0.18,0.01,0.05,0.33
+Demo Game 145,PS2,2014,Adventure,Capcom,0.93,2.61,0.19,0.04,3.78
+Demo Game 146,3DS,2016,Puzzle,Capcom,0.18,0.22,0.1,0.02,0.52
+Demo Game 147,PSP,2009,Adventure,Capcom,1.02,0.18,0.02,0.01,1.23
+Demo Game 148,PS3,2015,Role-Playing,Ubisoft,0.04,0.02,0.02,0.01,0.08
+Demo Game 149,Switch,2017,Strategy,Electronic Arts,0.18,0.11,0.01,0.05,0.35
+Demo Game 150,Switch,2001,Puzzle,Electronic Arts,0.11,0.11,0.01,0.03,0.26
+Demo Game 151,PS3,2011,Sports,Activision,0.12,1.17,0.15,0.17,1.6
+Demo Game 152,Wii,2005,Puzzle,Indie Studio,0.35,0.34,0.02,0.38,1.11
+Demo Game 153,PSP,2019,Puzzle,Take-Two,1.39,0.1,0.36,0.45,2.29
+Demo Game 154,3DS,2002,Simulation,Indie Studio,0.18,0.05,0.02,0.04,0.3
+Demo Game 155,PS4,2015,Strategy,Bandai Namco,0.07,0.26,0.01,0.28,0.61
+Demo Game 156,DS,2020,Strategy,Nintendo,0.12,0.23,0.03,0.1,0.48
+Demo Game 157,3DS,2005,Adventure,Sony,0.09,0.22,0.05,0.05,0.41
+Demo Game 158,Wii,2020,Racing,Capcom,0.13,0.01,0.1,0.01,0.25
+Demo Game 159,PS2,2009,Strategy,Electronic Arts,0.04,0.08,0.01,0.06,0.18
+Demo Game 160,PC,2024,Strategy,Electronic Arts,0.39,0.6,0.08,0.15,1.22
+Demo Game 161,PS4,2004,Sports,Electronic Arts,2.01,1.04,0.56,0.17,3.79
+Demo Game 162,PS3,2023,Shooter,Nintendo,1.16,0.3,0.15,0.04,1.66
+Demo Game 163,PS4,2022,Sports,Ubisoft,0.27,1.5,0.07,1.18,3.02
+Demo Game 164,PS3,2019,Simulation,Electronic Arts,0.4,1.04,0.04,0.82,2.3
+Demo Game 165,PS4,2002,Simulation,Sony,0.07,0.1,0.01,0.0,0.18
+Demo Game 166,Switch,2016,Strategy,Activision,0.16,0.09,0.15,0.22,0.61
+Demo Game 167,PC,2011,Role-Playing,Sega,0.93,1.1,0.16,0.37,2.56
+Demo Game 168,3DS,2007,Platform,Capcom,0.1,0.3,0.06,0.16,0.62
+Demo Game 169,X360,2012,Role-Playing,Sega,0.19,0.12,0.08,0.02,0.41
+Demo Game 170,PS4,2021,Racing,Take-Two,0.08,0.11,0.0,0.26,0.46
+Demo Game 171,Switch,2015,Platform,Electronic Arts,0.03,0.01,0.02,0.02,0.08
+Demo Game 172,Wii,2014,Action,Indie Studio,0.33,0.33,0.31,0.03,1.0
+Demo Game 173,PS3,2001,Sports,Ubisoft,4.4,0.99,0.73,0.54,6.66
+Demo Game 174,PC,2013,Role-Playing,Sony,0.1,0.04,0.01,0.03,0.18
+Demo Game 175,PS4,2021,Strategy,Capcom,0.1,0.04,0.01,0.07,0.21
+Demo Game 176,PSP,2007,Simulation,Electronic Arts,0.19,0.22,0.01,0.02,0.44
+Demo Game 177,PC,2017,Simulation,Take-Two,0.13,0.08,0.02,0.05,0.27
+Demo Game 178,3DS,2013,Puzzle,Sony,0.16,0.56,0.01,0.1,0.84
+Demo Game 179,Switch,2001,Adventure,Electronic Arts,0.37,0.38,0.1,0.01,0.86
+Demo Game 180,PS2,2010,Racing,Sega,0.13,0.3,0.07,0.16,0.66
+Demo Game 181,Wii,2016,Sports,Ubisoft,0.3,0.29,0.08,0.07,0.74
+Demo Game 182,PS4,2006,Role-Playing,Sega,0.18,0.13,0.1,0.08,0.49
+Demo Game 183,Wii,2010,Shooter,Indie Studio,1.52,3.16,0.15,0.48,5.32
+Demo Game 184,X360,2015,Sports,Take-Two,0.47,0.12,0.14,0.03,0.75
+Demo Game 185,PS4,2018,Action,Electronic Arts,0.17,0.1,0.04,0.01,0.32
+Demo Game 186,X360,2000,Adventure,Bandai Namco,0.75,0.7,0.56,0.2,2.21
+Demo Game 187,PS2,2004,Sports,Take-Two,0.66,1.06,0.11,0.37,2.21
+Demo Game 188,DS,2007,Puzzle,Take-Two,3.2,1.88,0.25,0.13,5.47
+Demo Game 189,PC,2015,Racing,Activision,0.18,0.73,0.03,0.01,0.95
+Demo Game 190,PS4,2011,Puzzle,Take-Two,0.4,0.28,0.26,0.29,1.23
+Demo Game 191,PSP,2000,Racing,Take-Two,0.39,0.23,0.24,0.03,0.9
+Demo Game 192,PC,2010,Adventure,Sony,1.17,0.5,0.01,0.49,2.17
+Demo Game 193,Wii,2024,Racing,Indie Studio,0.26,0.03,0.01,0.02,0.32
+Demo Game 194,3DS,2009,Adventure,Sega,0.11,0.05,0.03,0.05,0.24
+Demo Game 195,Wii,2001,Puzzle,Ubisoft,4.22,0.77,1.4,0.23,6.62
+Demo Game 196,PSP,2016,Puzzle,Activision,0.24,0.15,0.02,0.02,0.43
+Demo Game 197,PS3,2011,Platform,Activision,0.82,0.78,0.04,0.08,1.73
+Demo Game 198,PS2,2006,Platform,Sony,0.7,0.5,0.06,0.2,1.46
+Demo Game 199,Wii,2010,Strategy,Bandai Namco,0.11,0.08,0.03,0.0,0.23
+Demo Game 200,PC,2023,Racing,Activision,2.56,3.39,0.82,0.36,7.13
+Demo Game 201,Wii,2011,Racing,Nintendo,2.57,1.56,0.22,0.94,5.3
+Demo Game 202,X360,2024,Strategy,Indie Studio,0.53,0.14,0.09,0.13,0.89
+Demo Game 203,Wii,2000,Strategy,Electronic Arts,0.43,0.41,0.11,0.06,1.0
+Demo Game 204,Switch,2011,Role-Playing,Sony,0.05,0.1,0.01,0.03,0.2
+Demo Game 205,PS3,2005,Racing,Indie Studio,0.53,0.07,0.45,0.08,1.12
+Demo Game 206,X360,2004,Puzzle,Capcom,1.1,0.77,0.04,0.14,2.04
+Demo Game 207,PS2,2006,Puzzle,Ubisoft,0.14,0.02,0.06,0.02,0.25
+Demo Game 208,Switch,2024,Shooter,Take-Two,0.78,0.42,0.28,0.64,2.12
+Demo Game 209,DS,2019,Sports,Electronic Arts,1.38,0.8,0.1,0.17,2.45
+Demo Game 210,Switch,2015,Strategy,Bandai Namco,0.07,0.11,0.07,0.03,0.27
+Demo Game 211,DS,2021,Puzzle,Nintendo,0.42,0.41,0.04,0.14,1.0
+Demo Game 212,PS3,2008,Action,Capcom,0.22,0.14,0.03,0.18,0.58
+Demo Game 213,PS3,2013,Sports,Indie Studio,0.63,0.39,1.1,0.16,2.27
+Demo Game 214,PS2,2014,Shooter,Ubisoft,1.07,0.98,0.12,0.68,2.86
+Demo Game 215,PS3,2008,Shooter,Activision,0.2,0.07,0.12,0.05,0.43
+Demo Game 216,PS2,2002,Adventure,Bandai Namco,0.07,0.04,0.02,0.03,0.16
+Demo Game 217,PS4,2017,Puzzle,Sony,0.44,0.76,0.08,0.02,1.29
+Demo Game 218,X360,2007,Puzzle,Sony,0.07,0.12,0.03,0.09,0.31
+Demo Game 219,Wii,2013,Shooter,Sega,0.37,0.5,0.06,0.01,0.94
+Demo Game 220,DS,2017,Strategy,Indie Studio,1.31,0.29,0.19,0.59,2.39
+Demo Game 221,3DS,2015,Puzzle,Take-Two,0.17,0.06,0.05,0.09,0.36
+Demo Game 222,PC,2010,Strategy,Sony,0.09,0.09,0.06,0.03,0.27
+Demo Game 223,PS4,2024,Shooter,Electronic Arts,0.12,0.31,0.01,0.0,0.43
+Demo Game 224,Switch,2023,Adventure,Indie Studio,0.27,0.27,0.07,0.11,0.72
+Demo Game 225,3DS,2024,Simulation,Sega,0.13,0.12,0.06,0.05,0.36
+Demo Game 226,PSP,2000,Simulation,Bandai Namco,0.15,0.09,0.0,0.01,0.26
+Demo Game 227,DS,2014,Platform,Bandai Namco,0.47,0.27,0.14,0.02,0.91
+Demo Game 228,PS2,2004,Simulation,Ubisoft,1.44,1.19,0.12,0.05,2.8
+Demo Game 229,3DS,2005,Racing,Capcom,0.13,0.23,0.09,0.05,0.5
+Demo Game 230,PS2,2011,Adventure,Activision,0.34,0.17,0.41,0.04,0.95
+Demo Game 231,Wii,2007,Platform,Sega,0.09,0.06,0.18,0.58,0.91
+Demo Game 232,PS4,2003,Action,Sony,0.14,0.56,0.13,0.11,0.94
+Demo Game 233,Switch,2008,Role-Playing,Bandai Namco,0.28,0.13,0.18,0.06,0.64
+Demo Game 234,Switch,2018,Shooter,Sega,0.22,0.39,0.37,0.21,1.19
+Demo Game 235,PSP,2010,Adventure,Sony,0.84,0.39,0.02,0.01,1.26
+Demo Game 236,PS3,2019,Action,Capcom,1.26,1.63,0.44,1.46,4.79
+Demo Game 237,Switch,2014,Puzzle,Bandai Namco,0.24,0.04,0.12,0.07,0.46
+Demo Game 238,X360,2012,Simulation,Ubisoft,0.12,0.08,0.03,0.02,0.24
+Demo Game 239,Switch,2015,Shooter,Capcom,0.59,0.94,0.09,0.11,1.73
+Demo Game 240,Switch,2020,Action,Bandai Namco,1.13,1.99,0.02,0.64,3.78
+Demo Game 241,PS2,2003,Role-Playing,Capcom,2.03,0.58,0.02,0.16,2.78
+Demo Game 242,Wii,2019,Puzzle,Bandai Namco,0.07,0.19,0.04,0.04,0.34
+Demo Game 243,PS4,2020,Simulation,Capcom,3.13,4.78,0.56,2.04,10.52
+Demo Game 244,PSP,2013,Simulation,Nintendo,0.69,0.07,0.02,0.07,0.85
+Demo Game 245,PS4,2013,Action,Indie Studio,0.16,0.24,0.03,0.01,0.45
+Demo Game 246,3DS,2015,Adventure,Activision,0.05,0.03,0.0,0.01,0.1
+Demo Game 247,PS2,2012,Role-Playing,Bandai Namco,0.58,0.29,0.04,0.09,1.0
+Demo Game 248,X360,2012,Racing,Activision,0.07,0.51,0.11,0.0,0.69
+Demo Game 249,PC,2016,Puzzle,Sega,1.12,0.59,1.06,0.8,3.57
+Demo Game 250,X360,2018,Simulation,Sega,1.94,0.98,0.31,0.04,3.27
+Demo Game 251,PS3,2000,Strategy,Ubisoft,0.23,0.2,0.05,0.06,0.54
+Demo Game 252,PS3,2007,Puzzle,Bandai Namco,0.06,0.19,0.07,0.01,0.33
+Demo Game 253,Switch,2000,Strategy,Sony,0.35,0.14,0.03,0.05,0.57
+Demo Game 254,Switch,2006,Role-Playing,Nintendo,0.04,0.05,0.01,0.0,0.1
+Demo Game 255,PSP,2014,Racing,Indie Studio,0.36,0.29,0.14,0.15,0.95
+Demo Game 256,PC,2013,Racing,Sega,0.06,0.19,0.08,0.01,0.34
+Demo Game 257,3DS,2018,Puzzle,Ubisoft,0.32,0.55,0.12,0.07,1.06
+Demo Game 258,PSP,2009,Adventure,Activision,0.05,0.05,0.01,0.01,0.11
+Demo Game 259,3DS,2022,Racing,Ubisoft,0.38,1.13,0.16,0.11,1.78
+Demo Game 260,X360,2011,Shooter,Electronic Arts,0.32,0.07,0.05,0.01,0.45
+Demo Game 261,Switch,2005,Strategy,Ubisoft,0.16,0.06,0.04,0.08,0.34
+Demo Game 262,PS3,2020,Sports,Bandai Namco,0.31,0.19,0.09,0.11,0.7
+Demo Game 263,DS,2022,Action,Take-Two,0.91,3.31,0.12,1.43,5.77
+Demo Game 264,X360,2012,Platform,Take-Two,0.3,0.35,0.09,0.48,1.22
+Demo Game 265,3DS,2000,Racing,Bandai Namco,0.22,0.09,0.03,0.07,0.4
+Demo Game 266,X360,2002,Action,Indie Studio,0.84,0.62,0.01,0.06,1.53
+Demo Game 267,PS2,2005,Adventure,Indie Studio,0.02,0.04,0.04,0.03,0.13
+Demo Game 268,X360,2016,Racing,Sony,0.15,0.12,0.03,0.02,0.33
+Demo Game 269,PSP,2004,Puzzle,Activision,0.34,0.26,0.08,0.01,0.7
+Demo Game 270,PS3,2002,Racing,Sony,0.17,0.03,0.02,0.04,0.26
+Demo Game 271,Wii,2020,Platform,Take-Two,0.04,0.15,0.02,0.04,0.25
+Demo Game 272,Switch,2024,Strategy,Ubisoft,1.04,0.76,1.21,0.12,3.13
+Demo Game 273,PS3,2001,Adventure,Nintendo,0.66,0.12,0.39,0.49,1.65
+Demo Game 274,PS4,2016,Strategy,Sega,0.63,0.52,0.14,0.57,1.86
+Demo Game 275,PS4,2011,Sports,Bandai Namco,1.4,0.56,0.14,0.0,2.1
+Demo Game 276,Switch,2010,Sports,Ubisoft,0.2,0.1,0.04,0.01,0.35
+Demo Game 277,Wii,2010,Simulation,Activision,0.34,0.07,0.12,0.03,0.57
+Demo Game 278,DS,2013,Adventure,Sega,0.51,1.02,0.06,0.01,1.59
+Demo Game 279,PC,2011,Strategy,Bandai Namco,0.3,0.45,0.11,0.18,1.03
+Demo Game 280,PS2,2013,Sports,Ubisoft,1.35,0.82,0.06,0.15,2.38
+Demo Game 281,PSP,2015,Puzzle,Take-Two,0.1,0.04,0.0,0.0,0.15
+Demo Game 282,PSP,2003,Platform,Ubisoft,0.66,0.92,0.35,0.65,2.58
+Demo Game 283,PS3,2013,Puzzle,Take-Two,0.65,0.68,0.14,0.23,1.71
+Demo Game 284,PS3,2016,Puzzle,Electronic Arts,0.13,0.16,0.02,0.0,0.32
+Demo Game 285,X360,2022,Adventure,Capcom,0.35,0.44,0.38,0.21,1.38
+Demo Game 286,3DS,2004,Sports,Indie Studio,0.57,0.59,0.13,0.15,1.45
+Demo Game 287,PS3,2022,Sports,Sony,0.23,0.27,0.05,0.15,0.7
+Demo Game 288,PS3,2014,Adventure,Capcom,0.23,0.21,0.27,0.13,0.84
+Demo Game 289,PS3,2023,Shooter,Activision,0.29,0.36,0.17,0.17,0.99
+Demo Game 290,PS2,2015,Strategy,Capcom,2.1,1.88,0.17,1.44,5.59
+Demo Game 291,Wii,2013,Sports,Indie Studio,0.3,0.33,0.56,0.29,1.48
+Demo Game 292,PS4,2018,Platform,Activision,0.62,1.5,0.22,0.89,3.23
+Demo Game 293,Switch,2017,Platform,Sony,0.82,0.18,0.11,0.08,1.19
+Demo Game 294,X360,2007,Sports,Electronic Arts,0.6,0.16,0.2,0.12,1.09
+Demo Game 295,PS4,2024,Role-Playing,Electronic Arts,0.21,0.11,0.02,0.05,0.39
+Demo Game 296,DS,2018,Platform,Ubisoft,0.09,0.07,0.03,0.04,0.23
+Demo Game 297,Switch,2015,Action,Sega,0.19,0.15,0.09,0.18,0.62
+Demo Game 298,Wii,2011,Role-Playing,Nintendo,0.07,0.2,0.13,0.02,0.42
+Demo Game 299,3DS,2022,Action,Nintendo,0.05,0.14,0.37,0.04,0.61
+Demo Game 300,Switch,2007,Puzzle,Take-Two,0.09,0.13,0.02,0.2,0.44
+Demo Game 301,DS,2001,Sports,Indie Studio,0.22,0.13,0.09,0.09,0.52
+Demo Game 302,Wii,2016,Racing,Capcom,1.41,0.8,0.28,0.19,2.67
+Demo Game 303,PS3,2016,Sports,Capcom,0.31,0.41,0.36,0.11,1.19
+Demo Game 304,X360,2003,Shooter,Activision,0.15,0.17,0.06,0.25,0.62
+Demo Game 305,3DS,2001,Racing,Take-Two,0.25,0.25,0.02,0.06,0.58
+Demo Game 306,Switch,2017,Action,Nintendo,1.29,0.43,1.55,0.18,3.46
+Demo Game 307,PS2,2001,Action,Bandai Namco,0.3,0.08,0.14,0.18,0.7
+Demo Game 308,PS2,2004,Shooter,Nintendo,2.29,2.33,2.28,0.05,6.95
+Demo Game 309,3DS,2009,Sports,Capcom,0.47,0.39,0.04,0.01,0.91
+Demo Game 310,Switch,2021,Adventure,Electronic Arts,0.59,0.28,0.02,0.15,1.04
+Demo Game 311,X360,2002,Shooter,Take-Two,0.57,0.42,0.17,0.09,1.24
+Demo Game 312,PS2,2001,Action,Activision,0.09,0.25,0.24,0.09,0.66
+Demo Game 313,Wii,2000,Shooter,Sega,0.35,0.56,0.53,0.0,1.44
+Demo Game 314,PC,2012,Shooter,Ubisoft,0.36,0.03,0.03,0.03,0.45
+Demo Game 315,Wii,2008,Shooter,Capcom,0.5,0.35,0.61,0.12,1.57
+Demo Game 316,3DS,2011,Simulation,Ubisoft,0.07,0.05,0.0,0.02,0.13
+Demo Game 317,X360,2001,Shooter,Electronic Arts,0.11,0.12,0.01,0.01,0.25
+Demo Game 318,PSP,2003,Role-Playing,Ubisoft,0.46,1.51,0.15,0.12,2.24
+Demo Game 319,Wii,2002,Sports,Indie Studio,0.34,0.37,0.07,0.02,0.79
+Demo Game 320,PS2,2010,Action,Electronic Arts,0.18,1.05,0.4,0.16,1.78
+Demo Game 321,DS,2000,Puzzle,Electronic Arts,0.15,0.3,0.04,0.0,0.5
+Demo Game 322,PSP,2023,Sports,Bandai Namco,0.72,0.54,0.31,0.11,1.68
+Demo Game 323,PS2,2010,Role-Playing,Indie Studio,0.25,0.54,0.32,0.14,1.25
+Demo Game 324,PSP,2006,Action,Sony,0.58,0.36,0.26,0.17,1.37
+Demo Game 325,Wii,2020,Sports,Capcom,0.11,0.64,0.73,0.18,1.66
+Demo Game 326,PS2,2002,Puzzle,Take-Two,0.14,0.04,0.1,0.01,0.29
+Demo Game 327,Wii,2008,Puzzle,Electronic Arts,0.77,1.11,0.4,0.17,2.46
+Demo Game 328,3DS,2000,Action,Take-Two,0.87,0.4,0.32,0.23,1.81
+Demo Game 329,PS4,2021,Action,Electronic Arts,1.05,0.31,0.12,0.15,1.63
+Demo Game 330,PS3,2017,Puzzle,Ubisoft,0.68,1.12,0.02,0.03,1.85
+Demo Game 331,PS2,2020,Puzzle,Take-Two,0.7,0.25,0.14,0.1,1.19
+Demo Game 332,PC,2003,Strategy,Indie Studio,0.33,0.14,0.07,0.05,0.59
+Demo Game 333,3DS,2008,Shooter,Sony,0.27,0.25,0.07,0.18,0.77
+Demo Game 334,X360,2013,Strategy,Electronic Arts,0.03,0.01,0.01,0.0,0.05
+Demo Game 335,PS3,2001,Strategy,Nintendo,0.08,0.07,0.02,0.05,0.22
+Demo Game 336,X360,2000,Puzzle,Sega,0.22,0.06,0.06,0.08,0.42
+Demo Game 337,Switch,2000,Platform,Ubisoft,0.62,0.15,0.04,0.39,1.19
+Demo Game 338,DS,2013,Racing,Capcom,0.69,0.21,0.49,0.24,1.63
+Demo Game 339,Switch,2020,Role-Playing,Nintendo,0.09,0.04,0.03,0.07,0.22
+Demo Game 340,PS2,2021,Adventure,Indie Studio,0.07,0.02,0.02,0.01,0.12
+Demo Game 341,X360,2000,Adventure,Ubisoft,0.19,0.35,0.04,0.12,0.69
+Demo Game 342,Switch,2024,Simulation,Electronic Arts,1.89,0.69,0.28,0.31,3.17
+Demo Game 343,3DS,2002,Simulation,Bandai Namco,0.31,0.44,0.05,0.01,0.82
+Demo Game 344,PS2,2011,Adventure,Nintendo,0.75,0.52,0.1,0.44,1.81
+Demo Game 345,X360,2022,Strategy,Take-Two,0.03,0.07,0.06,0.02,0.19
+Demo Game 346,X360,2008,Simulation,Activision,0.41,0.07,0.0,0.1,0.58
+Demo Game 347,X360,2022,Simulation,Nintendo,0.88,0.69,0.29,0.02,1.9
+Demo Game 348,PS3,2007,Adventure,Activision,0.07,0.15,0.06,0.02,0.3
+Demo Game 349,Switch,2010,Simulation,Sega,1.6,0.98,0.25,0.09,2.92
+Demo Game 350,Wii,2020,Action,Activision,0.08,0.11,0.05,0.03,0.28
+Demo Game 351,PS4,2023,Adventure,Sony,0.38,0.18,0.18,0.07,0.81
+Demo Game 352,3DS,2015,Action,Indie Studio,0.4,0.22,0.14,0.05,0.81
+Demo Game 353,3DS,2016,Sports,Sony,0.61,0.43,0.07,0.27,1.38
+Demo Game 354,PS2,2020,Role-Playing,Take-Two,0.09,0.04,0.03,0.0,0.16
+Demo Game 355,Switch,2008,Simulation,Activision,0.36,0.21,0.08,0.01,0.66
+Demo Game 356,PS2,2003,Puzzle,Take-Two,0.25,0.35,0.17,0.06,0.83
+Demo Game 357,PS4,2003,Role-Playing,Ubisoft,0.29,0.09,0.02,0.33,0.73
+Demo Game 358,Wii,2014,Role-Playing,Indie Studio,0.77,0.56,0.01,0.05,1.4
+Demo Game 359,Wii,2023,Racing,Ubisoft,1.78,0.37,0.99,0.72,3.85
+Demo Game 360,PS4,2001,Shooter,Take-Two,0.07,0.39,0.1,0.05,0.61
+Demo Game 361,DS,2018,Puzzle,Bandai Namco,0.92,0.76,0.78,0.1,2.56
+Demo Game 362,PSP,2011,Puzzle,Take-Two,0.3,0.21,0.11,0.06,0.69
+Demo Game 363,Switch,2018,Racing,Electronic Arts,0.1,0.2,0.1,0.01,0.41
+Demo Game 364,Switch,2011,Adventure,Capcom,0.75,0.36,0.05,0.44,1.6
+Demo Game 365,Wii,2005,Strategy,Take-Two,0.64,0.55,0.01,0.03,1.23
+Demo Game 366,PSP,2004,Action,Activision,0.04,0.04,0.01,0.04,0.14
+Demo Game 367,PC,2015,Shooter,Activision,0.11,0.07,0.43,0.01,0.62
+Demo Game 368,Switch,2024,Puzzle,Electronic Arts,0.16,0.04,0.01,0.0,0.21
+Demo Game 369,Wii,2017,Adventure,Sega,0.2,0.1,0.04,0.07,0.41
+Demo Game 370,DS,2006,Simulation,Nintendo,0.23,0.45,0.16,0.13,0.97
+Demo Game 371,PSP,2019,Simulation,Activision,0.75,0.71,0.29,0.19,1.94
+Demo Game 372,PC,2021,Sports,Bandai Namco,0.35,0.19,0.04,0.09,0.67
+Demo Game 373,PSP,2015,Puzzle,Sega,1.34,0.08,0.04,0.0,1.46
+Demo Game 374,Switch,2007,Strategy,Sony,0.67,0.52,0.31,0.16,1.66
+Demo Game 375,DS,2006,Racing,Take-Two,0.51,0.71,0.34,0.05,1.62
+Demo Game 376,DS,2000,Action,Bandai Namco,1.32,0.31,0.19,0.11,1.93
+Demo Game 377,Wii,2005,Sports,Bandai Namco,1.11,2.74,0.21,0.27,4.33
+Demo Game 378,Switch,2011,Platform,Bandai Namco,0.1,0.38,0.06,0.12,0.66
+Demo Game 379,X360,2023,Strategy,Bandai Namco,0.02,0.02,0.01,0.01,0.06
+Demo Game 380,X360,2009,Shooter,Electronic Arts,0.19,0.25,0.06,0.14,0.64
+Demo Game 381,Wii,2009,Shooter,Take-Two,0.32,0.33,0.02,0.14,0.81
+Demo Game 382,PSP,2005,Shooter,Nintendo,1.93,1.18,0.37,0.59,4.07
+Demo Game 383,PS2,2012,Strategy,Sega,0.05,0.83,0.03,0.07,0.98
+Demo Game 384,PC,2004,Role-Playing,Bandai Namco,0.1,0.29,0.15,0.32,0.85
+Demo Game 385,Switch,2001,Strategy,Electronic Arts,0.02,0.09,0.02,0.01,0.14
+Demo Game 386,PS4,2008,Adventure,Indie Studio,0.1,0.07,0.03,0.02,0.22
+Demo Game 387,PS2,2005,Racing,Sega,0.21,0.12,0.02,0.07,0.42
+Demo Game 388,Wii,2001,Action,Activision,0.85,0.82,0.15,0.27,2.1
+Demo Game 389,Wii,2004,Strategy,Electronic Arts,0.04,0.27,0.0,0.0,0.32
+Demo Game 390,PS3,2015,Platform,Activision,0.47,0.24,0.2,0.06,0.97
+Demo Game 391,PS2,2018,Adventure,Ubisoft,0.05,0.1,0.06,0.0,0.21
+Demo Game 392,PSP,2012,Simulation,Ubisoft,1.14,0.46,0.88,0.95,3.42
+Demo Game 393,DS,2018,Puzzle,Take-Two,0.24,0.27,0.1,0.25,0.86
+Demo Game 394,PC,2013,Sports,Electronic Arts,0.24,0.13,0.03,0.03,0.42
+Demo Game 395,Switch,2004,Strategy,Capcom,0.06,0.15,0.02,0.04,0.28
+Demo Game 396,PC,2010,Platform,Sega,0.98,0.5,0.08,0.13,1.69
+Demo Game 397,PS4,2018,Role-Playing,Activision,0.16,0.09,0.07,0.01,0.31
+Demo Game 398,Switch,2020,Strategy,Take-Two,0.08,0.06,0.06,0.02,0.22
+Demo Game 399,PC,2013,Racing,Sony,1.07,1.03,0.29,0.11,2.5
+Demo Game 400,3DS,2019,Simulation,Bandai Namco,0.52,0.13,0.04,0.09,0.78
+Demo Game 401,Switch,2022,Racing,Take-Two,0.24,0.58,0.06,0.07,0.95
+Demo Game 402,PC,2010,Strategy,Nintendo,0.32,0.23,0.02,0.09,0.65
+Demo Game 403,X360,2000,Action,Capcom,0.48,0.3,0.15,0.1,1.03
+Demo Game 404,X360,2010,Platform,Ubisoft,0.85,0.56,0.08,0.1,1.59
+Demo Game 405,PS4,2021,Simulation,Take-Two,0.21,0.15,0.05,0.32,0.72
+Demo Game 406,Switch,2024,Shooter,Ubisoft,0.16,0.3,0.06,0.08,0.6
+Demo Game 407,PS3,2017,Strategy,Bandai Namco,0.03,0.1,0.0,0.0,0.14
+Demo Game 408,Switch,2013,Platform,Indie Studio,0.86,0.74,0.07,0.09,1.76
+Demo Game 409,3DS,2002,Action,Bandai Namco,1.9,1.0,0.11,0.47,3.49
+Demo Game 410,Wii,2011,Shooter,Nintendo,1.38,1.06,0.15,0.38,2.97
+Demo Game 411,PS2,2008,Role-Playing,Capcom,0.15,0.23,0.07,0.21,0.66
+Demo Game 412,PS2,2018,Simulation,Sony,0.32,0.43,0.13,0.22,1.1
+Demo Game 413,3DS,2011,Adventure,Electronic Arts,0.57,0.04,0.21,0.03,0.86
+Demo Game 414,PS3,2004,Shooter,Electronic Arts,0.6,0.31,0.01,0.48,1.4
+Demo Game 415,3DS,2007,Strategy,Sony,0.05,0.11,0.05,0.04,0.25
+Demo Game 416,3DS,2005,Strategy,Nintendo,0.64,0.24,0.16,0.13,1.17
+Demo Game 417,PS3,2022,Strategy,Nintendo,0.25,0.72,0.18,0.01,1.16
+Demo Game 418,X360,2020,Strategy,Take-Two,0.12,0.35,0.55,0.01,1.03
+Demo Game 419,PS3,2013,Shooter,Ubisoft,1.23,1.41,0.35,0.0,2.99
+Demo Game 420,PC,2023,Platform,Sony,0.41,0.34,0.5,0.02,1.26
+Demo Game 421,X360,2001,Puzzle,Ubisoft,1.43,3.23,0.17,0.65,5.47
+Demo Game 422,PS2,2000,Simulation,Activision,0.46,0.38,0.03,0.25,1.12
+Demo Game 423,PSP,2019,Role-Playing,Indie Studio,0.35,0.16,0.06,0.18,0.76
+Demo Game 424,PC,2023,Shooter,Bandai Namco,0.27,1.57,0.32,0.44,2.6
+Demo Game 425,PS3,2011,Racing,Ubisoft,0.13,0.16,0.04,0.07,0.4
+Demo Game 426,PS3,2018,Shooter,Sony,0.64,0.54,0.06,0.2,1.44
+Demo Game 427,PSP,2007,Racing,Take-Two,0.32,0.07,0.06,0.08,0.52
+Demo Game 428,DS,2004,Racing,Sega,0.6,0.23,0.1,0.02,0.97
+Demo Game 429,X360,2022,Adventure,Take-Two,0.22,0.52,0.0,0.05,0.79
+Demo Game 430,Switch,2013,Adventure,Indie Studio,0.38,0.43,0.03,0.16,1.0
+Demo Game 431,Wii,2004,Shooter,Take-Two,0.26,0.66,0.22,0.11,1.26
+Demo Game 432,X360,2020,Action,Bandai Namco,1.44,0.91,0.3,0.06,2.7
+Demo Game 433,DS,2009,Adventure,Sega,0.24,0.14,0.14,0.04,0.55
+Demo Game 434,Wii,2003,Shooter,Sega,0.07,0.17,0.02,0.0,0.26
+Demo Game 435,PS3,2004,Puzzle,Take-Two,0.05,0.24,0.05,0.09,0.43
+Demo Game 436,PC,2013,Sports,Ubisoft,3.57,0.55,0.36,1.24,5.72
+Demo Game 437,PS4,2019,Simulation,Ubisoft,0.27,0.12,0.0,0.0,0.39
+Demo Game 438,Wii,2011,Action,Indie Studio,0.15,0.25,0.02,0.02,0.44
+Demo Game 439,Wii,2010,Platform,Capcom,2.2,1.25,0.59,0.16,4.21
+Demo Game 440,Wii,2010,Shooter,Sega,0.16,0.28,0.07,0.01,0.53
+Demo Game 441,X360,2018,Action,Nintendo,0.15,0.24,0.06,0.04,0.49
+Demo Game 442,PS2,2016,Sports,Nintendo,1.2,0.28,0.02,0.13,1.63
+Demo Game 443,PSP,2006,Strategy,Activision,0.09,0.09,0.08,0.03,0.28
+Demo Game 444,Switch,2018,Puzzle,Take-Two,0.77,0.29,0.08,0.04,1.17
+Demo Game 445,Switch,2000,Adventure,Activision,0.25,0.11,0.05,0.0,0.42
+Demo Game 446,DS,2001,Puzzle,Take-Two,0.48,0.51,0.14,0.36,1.5
+Demo Game 447,PC,2022,Action,Electronic Arts,0.26,0.11,0.13,0.01,0.51
+Demo Game 448,Wii,2009,Adventure,Nintendo,0.08,0.1,0.0,0.04,0.23
+Demo Game 449,PS3,2024,Strategy,Electronic Arts,2.33,0.64,0.32,0.57,3.86
+Demo Game 450,DS,2012,Racing,Sega,1.47,0.62,0.06,0.18,2.33
+Demo Game 451,PS4,2011,Role-Playing,Electronic Arts,0.1,0.05,0.07,0.02,0.24
+Demo Game 452,PS4,2000,Racing,Electronic Arts,0.36,0.22,0.46,0.09,1.12
+Demo Game 453,3DS,2020,Shooter,Take-Two,0.4,0.52,0.04,0.03,0.99
+Demo Game 454,PS2,2014,Sports,Sony,0.78,0.59,0.2,0.21,1.78
+Demo Game 455,PS3,2002,Simulation,Nintendo,0.56,0.17,0.1,0.1,0.93
+Demo Game 456,DS,2021,Shooter,Sony,0.64,0.63,0.2,0.14,1.61
+Demo Game 457,DS,2013,Sports,Activision,1.34,0.21,0.23,0.01,1.79
+Demo Game 458,DS,2004,Racing,Sony,0.73,0.45,0.6,0.13,1.91
+Demo Game 459,PS3,2011,Role-Playing,Sony,0.23,0.34,0.03,0.08,0.69
+Demo Game 460,DS,2007,Strategy,Electronic Arts,0.35,0.06,0.08,0.02,0.52
+Demo Game 461,PC,2005,Shooter,Take-Two,2.56,2.57,0.14,0.85,6.13
+Demo Game 462,PS3,2004,Adventure,Indie Studio,0.47,0.37,0.13,0.08,1.07
+Demo Game 463,PSP,2012,Adventure,Ubisoft,0.35,0.26,0.12,0.01,0.75
+Demo Game 464,Switch,2016,Racing,Nintendo,0.42,0.36,0.03,0.09,0.9
+Demo Game 465,PC,2007,Strategy,Take-Two,4.95,3.89,0.32,0.53,9.69
+Demo Game 466,PC,2012,Sports,Sony,0.52,0.44,0.04,0.14,1.13
+Demo Game 467,Switch,2010,Racing,Take-Two,0.17,0.08,0.06,0.12,0.42
+Demo Game 468,X360,2012,Platform,Electronic Arts,0.11,0.14,0.08,0.04,0.37
+Demo Game 469,X360,2017,Adventure,Ubisoft,0.49,0.34,0.03,0.15,1.02
+Demo Game 470,PSP,2014,Strategy,Electronic Arts,0.09,0.17,0.05,0.0,0.32
+Demo Game 471,PS3,2021,Puzzle,Nintendo,0.28,0.15,0.09,0.02,0.55
+Demo Game 472,Switch,2005,Strategy,Nintendo,0.04,0.02,0.03,0.0,0.08
+Demo Game 473,PS4,2012,Racing,Bandai Namco,0.25,0.33,0.02,0.12,0.72
+Demo Game 474,PC,2010,Adventure,Ubisoft,0.12,0.05,0.0,0.01,0.19
+Demo Game 475,Wii,2003,Puzzle,Take-Two,3.14,0.65,0.05,0.63,4.46
+Demo Game 476,PSP,2005,Simulation,Ubisoft,0.23,0.19,0.01,0.12,0.55
+Demo Game 477,Switch,2012,Strategy,Capcom,0.17,0.03,0.04,0.09,0.33
+Demo Game 478,PS4,2003,Platform,Capcom,0.71,0.31,0.45,0.14,1.62
+Demo Game 479,Wii,2004,Adventure,Sega,0.5,0.29,0.69,0.07,1.54
+Demo Game 480,Switch,2015,Racing,Bandai Namco,0.16,0.14,0.21,0.01,0.53
+Demo Game 481,3DS,2001,Role-Playing,Ubisoft,0.22,0.13,0.02,0.03,0.4
+Demo Game 482,PS4,2018,Racing,Activision,0.07,0.03,0.0,0.01,0.11
+Demo Game 483,PS3,2003,Shooter,Capcom,0.06,0.12,0.1,0.07,0.36
+Demo Game 484,PC,2001,Racing,Bandai Namco,0.47,0.12,0.01,0.04,0.64
+Demo Game 485,PSP,2005,Sports,Capcom,1.23,0.36,0.07,0.1,1.77
+Demo Game 486,PS2,2021,Platform,Ubisoft,0.28,0.24,0.43,0.12,1.07
+Demo Game 487,PS4,2016,Role-Playing,Take-Two,0.32,0.47,0.16,0.08,1.02
+Demo Game 488,PS4,2013,Shooter,Sega,0.07,0.06,0.07,0.02,0.22
+Demo Game 489,PSP,2020,Racing,Ubisoft,0.21,0.5,0.12,0.0,0.84
+Demo Game 490,PS2,2021,Sports,Bandai Namco,0.69,0.88,0.21,0.07,1.85
+Demo Game 491,Wii,2009,Sports,Take-Two,0.04,0.14,0.09,0.02,0.3
+Demo Game 492,X360,2003,Platform,Capcom,0.46,0.53,0.31,0.03,1.33
+Demo Game 493,Wii,2003,Adventure,Sony,0.13,0.24,0.04,0.01,0.42
+Demo Game 494,DS,2012,Shooter,Indie Studio,0.1,0.05,0.03,0.01,0.18
+Demo Game 495,DS,2001,Platform,Ubisoft,0.22,0.19,0.06,0.07,0.55
+Demo Game 496,Wii,2009,Puzzle,Sony,0.02,0.02,0.02,0.01,0.06
+Demo Game 497,PS2,2015,Simulation,Bandai Namco,1.38,3.51,0.54,0.56,5.99
+Demo Game 498,Switch,2023,Strategy,Ubisoft,0.21,0.1,0.05,0.03,0.4
+Demo Game 499,DS,2013,Sports,Activision,1.2,0.23,0.1,0.19,1.72
+Demo Game 500,PS4,2011,Simulation,Ubisoft,2.78,0.92,0.12,0.33,4.16
+Demo Game 501,PSP,2008,Strategy,Activision,0.09,0.09,0.07,0.02,0.27
+Demo Game 502,PS4,2001,Simulation,Electronic Arts,0.38,0.27,0.06,0.02,0.74
+Demo Game 503,Switch,2009,Role-Playing,Take-Two,1.74,0.85,0.45,0.03,3.07
+Demo Game 504,PS3,2000,Shooter,Sega,0.35,0.33,0.03,0.25,0.96
+Demo Game 505,PS2,2013,Role-Playing,Capcom,0.19,0.42,0.13,0.54,1.28
+Demo Game 506,DS,2008,Simulation,Activision,0.44,0.45,0.03,0.01,0.93
+Demo Game 507,PS2,2023,Adventure,Ubisoft,1.38,0.66,0.94,0.32,3.3
+Demo Game 508,Wii,2000,Shooter,Sega,0.56,0.13,0.03,0.15,0.87
+Demo Game 509,PS3,2000,Adventure,Nintendo,0.2,0.08,0.03,0.04,0.34
+Demo Game 510,PS3,2002,Strategy,Ubisoft,0.81,0.25,0.17,0.16,1.4
+Demo Game 511,X360,2005,Action,Sony,2.29,1.62,0.14,0.24,4.28
+Demo Game 512,PC,2010,Adventure,Ubisoft,0.35,0.15,0.06,0.01,0.56
+Demo Game 513,Wii,2021,Strategy,Bandai Namco,0.51,0.18,0.25,0.06,1.0
+Demo Game 514,X360,2017,Adventure,Indie Studio,0.15,0.11,0.06,0.0,0.32
+Demo Game 515,Switch,2013,Sports,Sega,0.05,0.23,0.09,0.11,0.48
+Demo Game 516,PSP,2006,Shooter,Sega,0.69,0.05,0.03,0.03,0.81
+Demo Game 517,PSP,2007,Action,Take-Two,0.19,0.13,0.01,0.0,0.33
+Demo Game 518,PSP,2010,Action,Nintendo,2.69,0.55,0.35,0.41,4.0
+Demo Game 519,PSP,2010,Shooter,Capcom,0.11,0.05,0.0,0.03,0.19
+Demo Game 520,PC,2020,Strategy,Activision,0.21,0.5,0.16,0.46,1.33
+Demo Game 521,Switch,2016,Strategy,Electronic Arts,1.11,0.59,0.17,0.27,2.14
+Demo Game 522,DS,2009,Role-Playing,Sega,0.16,0.17,0.04,0.11,0.48
+Demo Game 523,Switch,2020,Role-Playing,Nintendo,0.94,0.58,0.33,0.38,2.24
+Demo Game 524,Switch,2005,Strategy,Electronic Arts,1.97,1.37,0.04,0.03,3.42
+Demo Game 525,PS3,2011,Sports,Sony,0.54,0.25,0.56,0.31,1.66
+Demo Game 526,Wii,2017,Shooter,Ubisoft,0.7,0.87,0.17,0.29,2.02
+Demo Game 527,PS3,2005,Sports,Capcom,1.27,0.43,0.7,0.02,2.41
+Demo Game 528,PSP,2003,Sports,Sony,5.21,2.3,2.46,1.07,11.03
+Demo Game 529,3DS,2023,Shooter,Sega,1.35,0.54,0.57,0.75,3.2
+Demo Game 530,PS4,2023,Platform,Nintendo,0.26,0.32,0.0,0.07,0.65
+Demo Game 531,Wii,2013,Platform,Capcom,0.1,0.23,0.05,0.02,0.39
+Demo Game 532,PC,2004,Action,Sony,2.72,1.93,0.58,0.02,5.26
+Demo Game 533,X360,2002,Adventure,Sega,0.14,0.37,0.06,0.15,0.72
+Demo Game 534,PS2,2008,Action,Ubisoft,0.08,0.06,0.02,0.0,0.16
+Demo Game 535,PC,2005,Adventure,Bandai Namco,0.22,0.19,0.03,0.0,0.45
+Demo Game 536,X360,2002,Simulation,Sega,0.26,0.43,0.04,0.04,0.77
+Demo Game 537,Wii,2002,Strategy,Ubisoft,0.13,0.1,0.01,0.02,0.26
+Demo Game 538,PC,2007,Platform,Nintendo,0.57,0.5,0.09,0.29,1.45
+Demo Game 539,Switch,2007,Role-Playing,Sony,0.61,0.63,1.01,0.22,2.47
+Demo Game 540,PS4,2024,Racing,Nintendo,0.07,0.04,0.03,0.01,0.15
+Demo Game 541,3DS,2007,Shooter,Bandai Namco,0.15,0.31,0.01,0.06,0.52
+Demo Game 542,PS4,2016,Strategy,Sega,0.14,0.19,0.05,0.02,0.4
+Demo Game 543,PS3,2024,Action,Electronic Arts,0.07,0.34,0.05,0.03,0.48
+Demo Game 544,PSP,2014,Platform,Activision,0.19,0.77,0.32,0.1,1.38
+Demo Game 545,PC,2022,Shooter,Sega,0.75,0.48,0.1,0.25,1.58
+Demo Game 546,X360,2001,Platform,Nintendo,0.06,0.13,0.05,0.03,0.27
+Demo Game 547,PS4,2011,Puzzle,Electronic Arts,1.4,0.21,0.11,0.0,1.73
+Demo Game 548,PC,2018,Puzzle,Ubisoft,0.37,0.63,0.08,0.03,1.11
+Demo Game 549,PC,2006,Platform,Take-Two,0.06,0.07,0.03,0.14,0.3
+Demo Game 550,PS4,2014,Puzzle,Capcom,0.13,0.14,0.1,0.05,0.42
+Demo Game 551,PS4,2022,Adventure,Capcom,0.72,0.81,0.17,0.12,1.82
+Demo Game 552,PC,2006,Adventure,Indie Studio,0.47,0.16,0.18,0.11,0.92
+Demo Game 553,PSP,2004,Simulation,Take-Two,0.07,0.14,0.03,0.0,0.23
+Demo Game 554,PS2,2001,Puzzle,Capcom,0.18,0.18,0.03,0.09,0.48
+Demo Game 555,PS4,2003,Action,Electronic Arts,0.42,1.04,0.05,0.02,1.52
+Demo Game 556,DS,2022,Action,Bandai Namco,0.14,0.07,0.02,0.0,0.23
+Demo Game 557,PS3,2020,Platform,Take-Two,0.77,1.27,0.85,0.61,3.5
+Demo Game 558,3DS,2016,Strategy,Capcom,1.02,0.78,0.09,0.09,1.98
+Demo Game 559,PSP,2015,Platform,Indie Studio,0.74,0.18,0.18,0.37,1.47
+Demo Game 560,PS2,2004,Racing,Nintendo,0.31,0.09,0.04,0.01,0.45
+Demo Game 561,PC,2003,Role-Playing,Activision,0.14,0.68,0.23,0.46,1.51
+Demo Game 562,Wii,2018,Simulation,Bandai Namco,0.74,0.76,0.29,0.5,2.29
+Demo Game 563,Switch,2002,Role-Playing,Bandai Namco,3.09,0.42,0.71,0.26,4.48
+Demo Game 564,3DS,2017,Strategy,Electronic Arts,0.08,0.26,0.13,0.18,0.66
+Demo Game 565,DS,2015,Puzzle,Capcom,0.52,0.22,0.06,0.01,0.81
+Demo Game 566,PS2,2016,Strategy,Sega,0.05,0.05,0.05,0.02,0.17
+Demo Game 567,3DS,2018,Role-Playing,Sony,2.57,0.54,0.24,0.26,3.61
+Demo Game 568,PS4,2008,Puzzle,Bandai Namco,0.41,0.09,0.39,0.11,1.0
+Demo Game 569,Wii,2006,Adventure,Sega,1.12,0.4,0.36,0.59,2.47
+Demo Game 570,PS2,2006,Sports,Indie Studio,0.42,0.21,0.07,0.0,0.7
+Demo Game 571,PC,2018,Shooter,Sega,0.32,0.02,0.16,0.06,0.57
+Demo Game 572,PS3,2003,Racing,Sony,0.22,0.92,0.36,0.01,1.51
+Demo Game 573,Switch,2023,Platform,Capcom,0.04,0.06,0.05,0.03,0.17
+Demo Game 574,X360,2021,Role-Playing,Take-Two,0.19,0.43,0.02,0.0,0.65
+Demo Game 575,PS3,2019,Strategy,Capcom,1.37,2.25,0.38,0.06,4.06
+Demo Game 576,X360,2006,Racing,Take-Two,0.67,0.23,0.02,0.0,0.92
+Demo Game 577,Switch,2007,Sports,Bandai Namco,0.1,0.22,0.02,0.05,0.39
+Demo Game 578,Wii,2006,Puzzle,Take-Two,0.33,0.3,0.01,0.06,0.7
+Demo Game 579,PS3,2020,Strategy,Ubisoft,0.14,0.06,0.06,0.04,0.3
+Demo Game 580,DS,2001,Racing,Bandai Namco,0.53,0.6,0.02,0.02,1.18
+Demo Game 581,DS,2007,Adventure,Electronic Arts,1.84,0.31,0.2,0.01,2.35
+Demo Game 582,X360,2024,Strategy,Sony,0.88,0.37,0.28,0.44,1.97
+Demo Game 583,3DS,2008,Shooter,Sega,1.4,0.52,0.49,0.14,2.55
+Demo Game 584,PSP,2022,Simulation,Sony,0.48,0.79,0.39,0.03,1.7
+Demo Game 585,X360,2003,Racing,Take-Two,0.04,0.19,0.16,0.04,0.42
+Demo Game 586,PS2,2015,Adventure,Electronic Arts,0.09,0.03,0.04,0.09,0.25
+Demo Game 587,PS3,2021,Strategy,Sega,0.72,0.74,0.07,0.17,1.7
+Demo Game 588,PS3,2000,Shooter,Activision,1.27,1.38,0.53,0.0,3.19
+Demo Game 589,Switch,2024,Strategy,Bandai Namco,0.12,0.25,0.04,0.04,0.45
+Demo Game 590,3DS,2005,Action,Capcom,0.55,0.43,0.12,0.1,1.19
+Demo Game 591,PS3,2010,Shooter,Indie Studio,4.59,0.41,0.33,0.04,5.37
+Demo Game 592,PS2,2004,Platform,Nintendo,0.33,0.09,0.02,0.0,0.45
+Demo Game 593,X360,2002,Sports,Sega,0.09,0.1,0.04,0.0,0.22
+Demo Game 594,PC,2015,Action,Electronic Arts,0.44,1.04,0.13,0.34,1.95
+Demo Game 595,3DS,2010,Shooter,Capcom,0.11,0.11,0.01,0.01,0.24
+Demo Game 596,PSP,2010,Shooter,Take-Two,0.29,0.53,0.06,0.28,1.16
+Demo Game 597,Wii,2001,Sports,Indie Studio,3.05,0.28,0.78,0.89,5.01
+Demo Game 598,Wii,2006,Shooter,Bandai Namco,1.52,0.52,0.46,0.31,2.82
+Demo Game 599,PC,2016,Shooter,Sega,0.66,0.16,0.09,0.01,0.92
+Demo Game 600,DS,2001,Racing,Take-Two,0.19,0.47,0.24,0.04,0.94
+Demo Game 601,PC,2011,Simulation,Capcom,0.09,0.07,0.01,0.05,0.21
+Demo Game 602,Switch,2008,Racing,Take-Two,1.56,0.64,0.59,0.5,3.29
+Demo Game 603,Switch,2006,Action,Electronic Arts,0.08,0.14,0.03,0.01,0.25
+Demo Game 604,Switch,2003,Platform,Sega,0.16,0.07,0.0,0.0,0.24
+Demo Game 605,PS2,2021,Adventure,Electronic Arts,0.45,0.33,0.19,0.07,1.05
+Demo Game 606,DS,2005,Platform,Indie Studio,1.49,0.09,0.11,0.29,1.98
+Demo Game 607,PSP,2012,Platform,Indie Studio,0.39,0.21,0.42,0.1,1.12
+Demo Game 608,PC,2004,Adventure,Nintendo,0.16,0.31,0.02,0.06,0.56
+Demo Game 609,3DS,2005,Sports,Electronic Arts,0.26,0.1,0.2,0.01,0.56
+Demo Game 610,3DS,2003,Action,Sony,0.3,0.79,0.03,0.01,1.13
+Demo Game 611,DS,2005,Puzzle,Nintendo,1.25,0.38,0.65,0.03,2.3
+Demo Game 612,Switch,2006,Role-Playing,Sega,0.42,0.32,0.02,0.17,0.92
+Demo Game 613,Switch,2023,Racing,Indie Studio,0.58,0.31,0.03,0.18,1.11
+Demo Game 614,PS4,2012,Puzzle,Indie Studio,0.16,0.08,0.29,0.05,0.58
+Demo Game 615,PS3,2021,Puzzle,Ubisoft,0.75,0.53,0.69,0.12,2.09
+Demo Game 616,PS4,2009,Adventure,Activision,3.2,1.04,1.89,0.12,6.25
+Demo Game 617,DS,2023,Platform,Nintendo,0.08,0.46,0.0,0.39,0.93
+Demo Game 618,3DS,2022,Racing,Indie Studio,0.59,0.18,0.01,0.06,0.83
+Demo Game 619,Switch,2022,Adventure,Sega,0.34,0.1,0.22,0.01,0.68
+Demo Game 620,X360,2003,Adventure,Sony,0.07,0.05,0.0,0.02,0.15
+Demo Game 621,PS4,2005,Puzzle,Sega,0.17,0.23,0.17,0.01,0.58
+Demo Game 622,PS3,2021,Simulation,Electronic Arts,0.31,0.16,0.09,0.02,0.58
+Demo Game 623,PC,2018,Role-Playing,Nintendo,0.25,0.1,0.21,0.04,0.61
+Demo Game 624,PS3,2018,Sports,Electronic Arts,0.59,2.06,0.2,0.57,3.42
+Demo Game 625,X360,2003,Racing,Indie Studio,0.48,0.35,0.14,1.01,1.97
+Demo Game 626,PS2,2000,Shooter,Indie Studio,0.14,0.08,0.04,0.1,0.36
+Demo Game 627,X360,2009,Racing,Sega,0.27,0.25,0.09,0.08,0.69
+Demo Game 628,PS4,2003,Puzzle,Nintendo,0.14,0.06,0.01,0.01,0.22
+Demo Game 629,PC,2018,Shooter,Indie Studio,0.02,0.07,0.05,0.01,0.15
+Demo Game 630,X360,2021,Action,Sony,0.96,5.06,1.52,0.4,7.93
+Demo Game 631,Switch,2010,Adventure,Activision,2.57,0.55,0.68,0.73,4.53
+Demo Game 632,PS4,2016,Adventure,Nintendo,0.8,0.14,0.09,0.0,1.03
+Demo Game 633,DS,2011,Simulation,Activision,0.06,0.06,0.06,0.0,0.18
+Demo Game 634,PSP,2001,Puzzle,Activision,0.18,0.07,0.03,0.02,0.29
+Demo Game 635,Switch,2016,Simulation,Indie Studio,1.51,2.02,0.16,0.01,3.69
+Demo Game 636,X360,2002,Action,Activision,0.41,0.07,0.09,0.12,0.69
+Demo Game 637,X360,2018,Action,Indie Studio,0.21,0.66,0.12,0.14,1.12
+Demo Game 638,Switch,2006,Action,Indie Studio,5.44,1.41,0.66,0.24,7.75
+Demo Game 639,3DS,2005,Racing,Sega,0.37,0.08,0.15,0.01,0.6
+Demo Game 640,PC,2022,Simulation,Capcom,0.46,0.2,0.71,0.42,1.8
+Demo Game 641,PSP,2020,Action,Ubisoft,0.14,0.15,0.02,0.05,0.35
+Demo Game 642,X360,2006,Role-Playing,Sega,1.71,1.63,0.09,0.01,3.44
+Demo Game 643,PS3,2006,Puzzle,Indie Studio,0.41,0.31,0.13,0.11,0.96
+Demo Game 644,PS4,2012,Platform,Sony,2.6,0.67,0.68,0.39,4.36
+Demo Game 645,PS4,2000,Role-Playing,Activision,0.14,0.08,0.11,0.06,0.4
+Demo Game 646,PS2,2022,Simulation,Sega,0.08,0.15,0.03,0.0,0.26
+Demo Game 647,3DS,2005,Strategy,Take-Two,0.12,0.07,0.03,0.11,0.33
+Demo Game 648,PSP,2016,Racing,Sega,0.19,0.09,0.14,0.03,0.44
+Demo Game 649,3DS,2003,Strategy,Ubisoft,0.04,0.04,0.03,0.01,0.11
+Demo Game 650,Wii,2012,Shooter,Sega,1.35,0.94,0.23,0.43,2.96
