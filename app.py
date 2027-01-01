@@ -9,7 +9,7 @@ from src.machine_learning import train_sales_model
 from src.visualization import bar_chart, line_chart
 
 st.set_page_config(page_title="GameMarket Analytics", page_icon="🎮", layout="wide")
-st.title("🎮 GameMarket Analytics")
+st.title("🎮 Test GameMarket Analytics")
 st.caption("Explore historical video game sales, compare markets, and test a machine-learning sales model.")
 
 with st.sidebar:
